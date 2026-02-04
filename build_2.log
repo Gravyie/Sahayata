@@ -1,0 +1,185 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -scheme khuch -destination "platform=iOS Simulator,name=iPhone 16" build
+
+Resolve Package Graph
+
+
+Resolved source packages:
+  abseil: https://github.com/google/abseil-cpp-binary.git @ 1.2024072200.0
+  leveldb: https://github.com/firebase/leveldb.git @ 1.22.5
+  Firebase: https://github.com/firebase/firebase-ios-sdk @ 12.9.0
+  InteropForGoogle: https://github.com/google/interop-ios-for-google-sdks.git @ 101.0.0
+  nanopb: https://github.com/firebase/nanopb.git @ 2.30910.0
+  GoogleSignIn: https://github.com/google/GoogleSignIn-iOS @ 9.1.0
+  gRPC: https://github.com/google/grpc-binary.git @ 1.69.1
+  GTMSessionFetcher: https://github.com/google/gtm-session-fetcher.git @ 3.5.0
+  GTMAppAuth: https://github.com/google/GTMAppAuth.git @ 5.0.0
+  GoogleAppMeasurement: https://github.com/google/GoogleAppMeasurement.git @ 12.8.0
+  AppAuth: https://github.com/openid/AppAuth-iOS.git @ 2.0.0
+  Promises: https://github.com/google/promises.git @ 2.4.0
+  AppCheck: https://github.com/google/app-check.git @ 11.2.0
+  GoogleDataTransport: https://github.com/google/GoogleDataTransport.git @ 10.1.0
+  GoogleUtilities: https://github.com/google/GoogleUtilities.git @ 8.1.0
+  GoogleAdsOnDeviceConversion: https://github.com/googleads/google-ads-on-device-conversion-ios-sdk @ 3.2.0
+
+--- xcodebuild: WARNING: Using the first of multiple matching destinations:
+{ platform:iOS Simulator, arch:arm64, id:81FB6349-4803-4EA4-947B-5C25FFE81C7D, OS:18.5, name:iPhone 16 }
+{ platform:iOS Simulator, arch:x86_64, id:81FB6349-4803-4EA4-947B-5C25FFE81C7D, OS:18.5, name:iPhone 16 }
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'khuch' in project 'khuch' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 7fce0337f71a3bbcaf409e3d25cf5c33
+Build description path: /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/XCBuildData/7fce0337f71a3bbcaf409e3d25cf5c33.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk /Users/garv/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-d5fc8ad4295d2ef488fb7d0f804ce0c4.sdkstatcache
+    cd /Users/garv/Documents/Projects/AppleLab/khuch/khuch.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -o /Users/garv/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-d5fc8ad4295d2ef488fb7d0f804ce0c4.sdkstatcache
+
+ProcessProductPackaging "" /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch.app-Simulated.xcent (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "FAKETEAMID.com.example.khuch";
+}
+    
+    builtin-productPackagingUtility -entitlements -format xml -o /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch.app-Simulated.xcent
+
+WriteAuxiliaryFile /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.SwiftFileList (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    write-file /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.SwiftFileList
+
+WriteAuxiliaryFile /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.SwiftConstValuesFileList (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    write-file /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.LinkFileList (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    write-file /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.LinkFileList
+
+ProcessProductPackagingDER /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch.app-Simulated.xcent /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch.app-Simulated.xcent.der (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    /usr/bin/derq query -f xml -i /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch.app-Simulated.xcent -o /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch.app-Simulated.xcent.der --raw
+
+SwiftDriver khuch normal arm64 com.apple.xcode.tools.swift.compiler (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name khuch -Onone -enforce-exclusivity\=checked @/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.SwiftFileList -DDEBUG -enable-bare-slash-regex -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -target arm64-apple-ios18.5-simulator -g -module-cache-path /Users/garv/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Index.noindex/DataStore -swift-version 5 -I /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator -F /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-d5fc8ad4295d2ef488fb7d0f804ce0c4.sdkstatcache -output-file-map /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch-OutputFileMap.json -use-frontend-parseable-output -save-temps -no-color-diagnostics -serialize-diagnostics -emit-dependencies -emit-module -emit-module-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.swiftmodule -validate-clang-modules-once -clang-build-session-file /Users/garv/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/swift-overrides.hmap -emit-const-values -Xfrontend -const-gather-protocols-file -Xfrontend /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch_const_extract_protocols.json -Xcc -iquote -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-generated-files.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-own-target-headers.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-all-target-headers.hmap -Xcc -iquote -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-project-headers.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources-normal/arm64 -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources/arm64 -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch-Swift.h -working-directory /Users/garv/Documents/Projects/AppleLab/khuch -experimental-emit-module-separately -disable-cmo
+
+CompileAssetCatalogVariant thinned /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator/khuch.app /Users/garv/Documents/Projects/AppleLab/khuch/khuch/Assets.xcassets (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/garv/Documents/Projects/AppleLab/khuch/khuch/Assets.xcassets --compile /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/assetcatalog_dependencies_thinned --output-partial-info-plist /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone17,3 --filter-for-device-os-version 18.5 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 18.5 --platform iphonesimulator
+
+SwiftCompile normal arm64 Compiling\ CustomTabBar.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/CustomTabBar.swift (in target 'khuch' from project 'khuch')
+
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/CustomTabBar.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+
+SwiftCompile normal arm64 Compiling\ HomeFeedView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift (in target 'khuch' from project 'khuch')
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -c /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/TaxVaultView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DesignSystem.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/SignupView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/CustomTabBar.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ProfileImpactView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ConfettiView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/PDFCreator.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/MapPageView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LocationManager.swift -primary-file /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/UXComponents.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DetailView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/TaxCertificate.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DataManager.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/SahayataApp.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ContentView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/PostPageView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/Models.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LoginView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LaunchView.swift /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources/GeneratedAssetSymbols.swift -emit-dependencies-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/HomeFeedView.d -emit-const-values-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/HomeFeedView.swiftconstvalues -emit-reference-dependencies-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/HomeFeedView.swiftdeps -serialize-diagnostics-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/HomeFeedView.dia -emit-localized-strings -emit-localized-strings-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64 -target arm64-apple-ios18.5-simulator -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -I /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator -F /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator -no-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -module-cache-path /Users/garv/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -profile-generate -profile-coverage-mapping -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/garv/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/garv/Documents/Projects/AppleLab/khuch -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -enable-anonymous-context-mangled-names -file-compilation-dir /Users/garv/Documents/Projects/AppleLab/khuch -Xcc -ivfsstatcache -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-d5fc8ad4295d2ef488fb7d0f804ce0c4.sdkstatcache -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-generated-files.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-own-target-headers.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-all-target-headers.hmap -Xcc -iquote -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-project-headers.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources-normal/arm64 -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources/arm64 -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources -Xcc -DDEBUG\=1 -module-name khuch -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphonesimulator18.5 -external-plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -o /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/HomeFeedView.o -index-unit-output-path /khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/HomeFeedView.o -index-store-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Index.noindex/DataStore -index-system-modules
+
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift:192:20: error: initializer for conditional binding must have Optional type, not 'String'
+                if let desc = post.description {
+                   ^          ~~~~~~~~~~~~~~~~
+
+SwiftCompile normal arm64 Compiling\ ContentView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ContentView.swift (in target 'khuch' from project 'khuch')
+
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ContentView.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+
+SwiftCompile normal arm64 Compiling\ ConfettiView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ConfettiView.swift (in target 'khuch' from project 'khuch')
+
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ConfettiView.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ khuch (in target 'khuch' from project 'khuch')
+Failed frontend command:
+/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swift-frontend -frontend -emit-module -experimental-skip-non-inlinable-function-bodies-without-types /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/TaxVaultView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DesignSystem.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/SignupView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/CustomTabBar.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ProfileImpactView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ConfettiView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/PDFCreator.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/MapPageView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LocationManager.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/UXComponents.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DetailView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/TaxCertificate.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DataManager.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/SahayataApp.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/ContentView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/PostPageView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/Models.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LoginView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LaunchView.swift /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources/GeneratedAssetSymbols.swift -target arm64-apple-ios18.5-simulator -Xllvm -aarch64-use-tbi -enable-objc-interop -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator18.5.sdk -I /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator -F /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator -no-color-diagnostics -enable-testing -g -debug-info-format\=dwarf -dwarf-version\=5 -module-cache-path /Users/garv/Library/Developer/Xcode/DerivedData/ModuleCache.noindex -profile-generate -profile-coverage-mapping -swift-version 5 -enforce-exclusivity\=checked -Onone -D DEBUG -serialize-debugging-options -const-gather-protocols-file /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch_const_extract_protocols.json -enable-experimental-feature DebugDescriptionMacro -enable-bare-slash-regex -empty-abi-descriptor -validate-clang-modules-once -clang-build-session-file /Users/garv/Library/Developer/Xcode/DerivedData/ModuleCache.noindex/Session.modulevalidation -Xcc -working-directory -Xcc /Users/garv/Documents/Projects/AppleLab/khuch -resource-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift -enable-anonymous-context-mangled-names -file-compilation-dir /Users/garv/Documents/Projects/AppleLab/khuch -Xcc -ivfsstatcache -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/SDKStatCaches.noindex/iphonesimulator18.5-22F76-d5fc8ad4295d2ef488fb7d0f804ce0c4.sdkstatcache -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/swift-overrides.hmap -Xcc -iquote -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-generated-files.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-own-target-headers.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-all-target-headers.hmap -Xcc -iquote -Xcc /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/khuch-project-headers.hmap -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Products/Debug-iphonesimulator/include -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources-normal/arm64 -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources/arm64 -Xcc -I/Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/DerivedSources -Xcc -DDEBUG\=1 -module-name khuch -frontend-parseable-output -disable-clang-spi -target-sdk-version 18.5 -target-sdk-name iphonesimulator18.5 -external-plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/lib/swift/host/plugins\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -external-plugin-path /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/lib/swift/host/plugins\#/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin/swift-plugin-server -in-process-plugin-server-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/libSwiftInProcPluginServer.dylib -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/lib/swift/host/plugins -emit-module-doc-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.swiftdoc -emit-module-source-info-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.swiftsourceinfo -emit-objc-header-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch-Swift.h -serialize-diagnostics-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch-master-emit-module.dia -emit-dependencies-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch-master-emit-module.d -o /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.swiftmodule -emit-abi-descriptor-path /Users/garv/Library/Developer/Xcode/DerivedData/khuch-axxgtqnaftykwiegkgapeyvrygkq/Build/Intermediates.noindex/khuch.build/Debug-iphonesimulator/khuch.build/Objects-normal/arm64/khuch.abi.json
+
+EmitSwiftModule normal arm64 (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift:246:12: error: invalid redeclaration of 'CornerRadiusStyle'
+    struct CornerRadiusStyle: ViewModifier {
+           ^
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift:182:12: note: 'CornerRadiusStyle' previously declared here
+    struct CornerRadiusStyle: ViewModifier {
+           ^
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift:182:12: note: 'CornerRadiusStyle' previously declared here
+    struct CornerRadiusStyle: ViewModifier {
+           ^
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift:256:12: error: invalid redeclaration of 'CornerRadiusShape'
+    struct CornerRadiusShape: Shape {
+           ^
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift:192:12: note: 'CornerRadiusShape' previously declared here
+    struct CornerRadiusShape: Shape {
+           ^
+/Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift:192:12: note: 'CornerRadiusShape' previously declared here
+    struct CornerRadiusShape: Shape {
+           ^
+
+SwiftCompile normal arm64 Compiling\ DetailView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DetailView.swift (in target 'khuch' from project 'khuch')
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DetailView.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+
+SwiftCompile normal arm64 Compiling\ HandshakeView.swift,\ DesignSystem.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DesignSystem.swift (in target 'khuch' from project 'khuch')
+
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HandshakeView.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+
+SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/DesignSystem.swift (in target 'khuch' from project 'khuch')
+    cd /Users/garv/Documents/Projects/AppleLab/khuch
+    
+
+SwiftCompile normal arm64 Compiling\ LoginView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LoginView.swift (in target 'khuch' from project 'khuch')
+
+SwiftCompile normal arm64 Compiling\ LaunchView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/LaunchView.swift (in target 'khuch' from project 'khuch')
+
+SwiftDriverJobDiscovery normal arm64 Compiling CustomTabBar.swift (in target 'khuch' from project 'khuch')
+
+SwiftDriverJobDiscovery normal arm64 Compiling ConfettiView.swift (in target 'khuch' from project 'khuch')
+
+** BUILD FAILED **
+
+
+The following build commands failed:
+	SwiftCompile normal arm64 Compiling\ HomeFeedView.swift /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift (in target 'khuch' from project 'khuch')
+	SwiftCompile normal arm64 /Users/garv/Documents/Projects/AppleLab/khuch/khuch/HomeFeedView.swift (in target 'khuch' from project 'khuch')
+	SwiftEmitModule normal arm64 Emitting\ module\ for\ khuch (in target 'khuch' from project 'khuch')
+	EmitSwiftModule normal arm64 (in target 'khuch' from project 'khuch')
+	Building project khuch with scheme khuch
+(5 failures)

@@ -111,8 +111,6 @@
 				C802D8F22F32657B004F7755 /* khuch */,
 			);
 			name = khuch;
-			packageProductDependencies = (
-			);
 			productName = khuch;
 			productReference = C802D8F02F32657B004F7755 /* khuch.app */;
 			productType = "com.apple.product-type.application";
@@ -134,8 +132,6 @@
 				C802D9002F32657E004F7755 /* khuchTests */,
 			);
 			name = khuchTests;
-			packageProductDependencies = (
-			);
 			productName = khuchTests;
 			productReference = C802D8FD2F32657E004F7755 /* khuchTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -157,8 +153,6 @@
 				C802D90A2F32657E004F7755 /* khuchUITests */,
 			);
 			name = khuchUITests;
-			packageProductDependencies = (
-			);
 			productName = khuchUITests;
 			productReference = C802D9072F32657E004F7755 /* khuchUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -195,6 +189,10 @@
 			);
 			mainGroup = C802D8E72F32657B004F7755;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C802D9462F32818C004F7755 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+				C802D9472F328400004F7755 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = C802D8F12F32657B004F7755 /* Products */;
 			projectDirPath = "";
@@ -397,6 +395,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Sahayata;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -424,6 +423,7 @@
 				CURRENT_PROJECT_VERSION = 1;
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Sahayata;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -550,6 +550,25 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C802D9462F32818C004F7755 /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 12.9.0;
+			};
+		};
+		C802D9472F328400004F7755 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.1.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
 	};
 	rootObject = C802D8E82F32657B004F7755 /* Project object */;
 }
